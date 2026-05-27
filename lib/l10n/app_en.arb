@@ -1,0 +1,268 @@
+{
+  "@@locale": "en",
+  "appTitle": "Medicine Reminder",
+  "medicineListTitle": "My Medicines",
+  "addMedicineTitle": "Add Medicine",
+  "editMedicineTitle": "Edit Medicine",
+  "addMedicineTooltip": "Add Medicine",
+  "historyTooltip": "History / Stats",
+  "emptyMedicineList": "No medicines yet. Use the \"+\" button to add your first reminder.",
+  "deleteMedicineTitle": "Delete Medicine",
+  "deleteMedicineMessage": "\"{name}\" will be removed. All reminders will be cancelled.",
+  "@deleteMedicineMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "deletedMedicineMessage": "{name} deleted.",
+  "@deletedMedicineMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "startDatePickerHelp": "Start Date",
+  "endDatePickerHelp": "End Date",
+  "select": "Select",
+  "timePickerHelp": "Pick Time",
+  "errorEndBeforeStart": "End date cannot be earlier than the start date.",
+  "errorNoTimes": "Add at least one reminder time.",
+  "errorNoDays": "Select at least one weekday.",
+  "medicineNameLabel": "Medicine name",
+  "requiredField": "Required",
+  "doseLabel": "Dose",
+  "notesLabel": "Notes (optional)",
+  "startLabel": "Start",
+  "endLabel": "End",
+  "reminderTimes": "Reminder Times",
+  "editTime": "Edit time",
+  "remove": "Remove",
+  "addTime": "Add time",
+  "days": "Days",
+  "weekdaysPreset": "Weekdays",
+  "weekendPreset": "Weekend",
+  "allDaysPreset": "All",
+  "save": "Save",
+  "historyTitle": "History / Stats",
+  "last7Days": "Last 7 Days",
+  "statsTaken": "Taken",
+  "statsMissed": "Missed",
+  "statsSnoozed": "Snoozed",
+  "noLogs": "No entries yet.",
+  "plannedAt": "Scheduled: {time}",
+  "@plannedAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "takenAt": "Taken: {time}",
+  "@takenAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "statusTaken": "Taken",
+  "statusMissed": "Missed",
+  "statusSnoozed": "Snoozed",
+  "permissionRationale": "Allow notifications so we can remind you about your medicines.",
+  "notificationsGranted": "Notifications enabled.",
+  "notificationsDenied": "Notifications are disabled. Enable them from settings.",
+  "notificationActionTaken": "Taken",
+  "notificationActionSnooze": "Snooze",
+  "notificationActionSkip": "Skip",
+  "languageTooltip": "Change language",
+  "themeTooltip": "Toggle theme",
+  "languageSystemOption": "System default",
+  "languageTurkishOption": "Turkish",
+  "languageEnglishOption": "English",
+  "weekdayShortMonday": "Mon",
+  "weekdayShortTuesday": "Tue",
+  "weekdayShortWednesday": "Wed",
+  "weekdayShortThursday": "Thu",
+  "weekdayShortFriday": "Fri",
+  "weekdayShortSaturday": "Sat",
+  "weekdayShortSunday": "Sun",
+  "aiSuggestionsTitle": "AI suggestions",
+  "aiSuggestionsPreview": "Review two-sentence placeholders until your AI API key is connected.",
+  "aiSuggestionsEmptyState": "Add medications to unlock two-sentence AI briefings per drug.",
+  "aiSuggestionsViewButton": "Open AI briefings",
+  "aiSuggestionsConnectCta": "Connect your AI API to fill these two lines with leaflet insights.",
+  "aiSuggestionsError": "We could not reach the AI service. Try again in a moment.",
+  "aiSuggestionsRetry": "Retry",
+  "timingBucketMorning": "Morning",
+  "timingBucketMidday": "Midday",
+  "timingBucketEvening": "Evening",
+  "timingBucketLateNight": "Late night",
+  "overviewAdherenceLabel": "adherence",
+  "overviewTherapySnapshot": "Therapy snapshot",
+  "overviewMomentumMessage": "Keep riding the momentum. Streak {current} days \\u2022 Best {best} days",
+  "@overviewMomentumMessage": {
+    "placeholders": {
+      "current": {},
+      "best": {}
+    }
+  },
+  "historyKpiAdherenceLabel": "Adherence rate",
+  "historyKpiAdherenceTrendSteady": "+ steady",
+  "historyKpiAdherenceTrendImprove": "+ needs focus",
+  "historyKpiStreakLabel": "Active streak",
+  "historyKpiStreakStart": "start today",
+  "historyKpiStreakBest": "best {days} days",
+  "@historyKpiStreakBest": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "historyKpiOnTimeLabel": "On-time doses",
+  "historyKpiOnTimeUpToDate": "up to date",
+  "historyKpiOnTimePending": "{doses} pending doses",
+  "@historyKpiOnTimePending": {
+    "placeholders": {
+      "doses": {}
+    }
+  },
+  "historyTrendTitle": "Weekly adherence trend",
+  "historyTrendEmpty": "Tracking will appear here after a few days of logs.",
+  "historyTimingTitle": "Timing patterns",
+  "historyTimingEmpty": "Once reminders are logged we will spotlight the busiest parts of your day.",
+  "historyInsightsEmpty": "Insights will unlock once tracking data is available.",
+  "historyInsightsTitle": "Interactive insights",
+  "historyTimelineTitle": "Recent timeline",
+  "historyInsightConsistencyTitle": "Consistency",
+  "historyInsightConsistencyHigh": "Rock solid! {day} led the week—copy that routine elsewhere.",
+  "@historyInsightConsistencyHigh": {
+    "placeholders": {
+      "day": {}
+    }
+  },
+  "historyInsightConsistencyLow": "Small tweaks boost adherence. Anchor reminders to a daily habit to lift it above {percentage}%.",
+  "@historyInsightConsistencyLow": {
+    "placeholders": {
+      "percentage": {}
+    }
+  },
+  "historyInsightTimingTitle": "Timing focus",
+  "historyInsightTimingEmpty": "Once we learn your rhythm, we will highlight the calmest window.",
+  "historyInsightTimingTip": "{window} hosts the bulk of doses—use that energy to stack new meds nearby.",
+  "@historyInsightTimingTip": {
+    "placeholders": {
+      "window": {}
+    }
+  },
+  "historyInsightSnoozeTitle": "Snooze watch",
+  "historyInsightSnoozeLow": "Snoozes stay low. Keep leveraging reminders before they ring.",
+  "historyInsightSnoozeHigh": "Snoozes are creeping up—consider nudging reminders earlier or pairing them with alarms.",
+  "historyInsightOpportunityTitle": "Opportunity",
+  "historyInsightOpportunityTip": "Lowest momentum hit on {day}. Plan a gentle nudge or caregiver check-in there.",
+  "@historyInsightOpportunityTip": {
+    "placeholders": {
+      "day": {}
+    }
+  },
+  "sideEffectsTitle": "Side Effects",
+  "logNewSideEffect": "Log Side Effect",
+  "noSideEffects": "No side effects logged yet.",
+  "sideEffectLogged": "Side effect logged.",
+  "logSideEffectTitle": "Log Side Effect",
+  "sideEffectDescription": "Description",
+  "sideEffectDescriptionHint": "e.g., Headache, Nausea",
+  "severityLabel": "Severity",
+  "severityScale": "1 (Mild) - 5 (Severe)",
+  "conditionPregnancy": "Pregnancy",
+  "conditionHighBloodPressure": "High Blood Pressure",
+  "conditionDiabetes": "Diabetes",
+  "conditionHeartDisease": "Heart Disease",
+  "conditionKidneyDisease": "Kidney Disease",
+  "conditionLiverDisease": "Liver Disease",
+  "conditionAsthma": "Asthma",
+  "conditionStroke": "Stroke History",
+  "conditionSeizureDisorder": "Seizure Disorder",
+  "conditionImmuneDeficiency": "Immune Deficiency",
+  "conditionUlcer": "Stomach Ulcer",
+  "conditionThyroidDisorder": "Thyroid Disorder",
+  "healthProfileTitle": "Health Profile",
+  "healthProfileDescription": "Select any chronic conditions to enhance safety checks.",
+  "healthProfileUpdated": "Health profile updated.",
+  "safetyAndHealth": "Safety & Health",
+  "sideEffects": "Side Effects",
+  "healthProfile": "Health Profile",
+  "safetyWarningTitle": "Safety Warning",
+  "safetyIssuesDetected": "Issues Detected:",
+  "safetyProceedQuestion": "Do you want to proceed?",
+  "proceedAnyway": "Proceed Anyway",
+  "aiSuggestionsNoInfo": "No information available at this time.",
+  "settingsProfileSection": "Profile Section",
+  "settingsNameLabel": "Your Name",
+  "settingsAgeLabel": "Your Age",
+  "settingsStockWarningSection": "Stock Warning Limit",
+  "settingsStockWarningTitle": "Stock Warning Limit",
+  "settingsStockWarningDesc": "Warn when medicine count falls below:",
+  "settingsCriticalMedicinesCount": "Current critical medicines: {count}",
+  "@settingsCriticalMedicinesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "settingsCriticalMedicinesList": "Critical Medicines List",
+  "settingsCriticalStockWarning": "Critical Stock Warning",
+  "settingsMedicinesLeft": "{name} — {count} left",
+  "@settingsMedicinesLeft": {
+    "placeholders": {
+      "name": {},
+      "count": {}
+    }
+  },
+  "settingsAppearanceSection": "Appearance",
+  "settingsAppearanceTitle": "Appearance",
+  "settingsRefreshReminders": "Refresh Reminders",
+  "settingsRefreshRemindersDesc": "Reschedule all notifications",
+  "settingsRemindersRefreshed": "Reminders refreshed ✓",
+  "mapSearchButton": "Find Pharmacy",
+  "mapSearchTooltip": "Find nearest pharmacies",
+  "mapSearching": "Searching pharmacies...",
+  "mapSearchPrompt": "Find nearby → Tap Find Pharmacy",
+  "mapNotFound": "No pharmacy found",
+  "mapFound": "Found {count} pharmacies",
+  "@mapFound": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "mapError": "Failed to load pharmacies: {error}",
+  "@mapError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "mapAppOpenError": "Failed to open map application",
+  "mapPermissionDenied": "Location permission denied. Enable it in settings.",
+  "mapLocationButton": "My Location",
+  "mapRetryButton": "Retry",
+  "mapDirectionsButton": "Directions",
+  "medicineListHeader": "Tracking {count} medicines",
+  "@medicineListHeader": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "medicineListEmptyTitle": "No Medicines",
+  "medicineListEmptyDesc": "Add your first medicine to start tracking.",
+  "medicineListAddFirst": "Add First Medicine",
+  "settingsLanguageSection": "Language",
+  "settingsNotificationsSection": "Notifications",
+  "bottomNavMedicine": "My Medicines",
+  "bottomNavMap": "Pharmacy Map",
+  "bottomNavSettings": "Settings",
+  "profileTitle": "Profile",
+  "profileSaved": "Profile saved ✓",
+  "takeTodayDose": "Take Today's Dose",
+  "outOfStock": "Out of Stock",
+  "totalQuantityLabel": "Total Quantity (optional)",
+  "totalQuantityHint": "Leave empty to disable stock tracking",
+  "invalidNumberError": "Enter a valid number",
+  "dutyPharmacy": "Duty Pharmacy",
+  "apiTimeoutError": "API timed out. (15s)",
+  "apiFailureError": "API returned unsuccessful response."
+}

@@ -1,0 +1,54 @@
+name: medicine_reminder
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # iOS tarzı ikonlar
+  cupertino_icons: ^1.0.8
+
+  # 💊 Projede kullandığın gerekli paketler
+  intl: ^0.20.2
+  timezone: ^0.9.3
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  sqflite: ^2.3.3+1
+  shared_preferences: ^2.2.3
+  flutter_local_notifications: ^17.1.2
+  flutter_timezone: ^5.0.2
+  permission_handler: ^11.3.1
+  google_generative_ai: ^0.4.0
+
+  # 🗺️ Harita & Konum
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  url_launcher: ^6.3.1
+  http: ^1.2.2
+
+  # 🎨 Font
+  google_fonts: ^6.2.1
+  flutter_dotenv: ^6.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - .env
+
